@@ -179,9 +179,10 @@ The 3970X Threadripper processor has 32 Cores/64 Threads and 88 PCIe 4.0 Lanes w
 11. Netgear XS512EM 12-Port 10GigE/Multi-Gigabit Managed switch with 2 SPF+ 
 12. 4X SFP+ Twinax Direct attach Cable
 ### TDB
-USB Relay Board to activate coax relays
-12X  DC-18GHz 24VDC SPDT Coaxial Relays
-4X DC-18GHz 24VDC 4PDT Coaxial Relays
+1. 2X USB Relay Board to activate coax relay configurations
+2. 12X  DC-18GHz 24VDC SPDT Coaxial Relays
+3. 4X DC-18GHz 24VDC 4PDT Coaxial Relays
+4. Misc Cables and adapters including SMA/SMA patch cables 
 
 
 
