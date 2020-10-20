@@ -175,9 +175,10 @@ The 3970X Threadripper processor has 32 Cores/64 Threads and 88 PCIe 4.0 Lanes w
 7. 3X Seagate SkyHawk AI Surveillance 16TB 
 8. 1500W Power Supply
 9. Full Size EATX Case
-10. Windows 10 Pro (for VM's). 
+10. Windows 10 Pro (for VM). 
 11. Netgear XS512EM 12-Port 10GigE/Multi-Gigabit Managed switch with 2 SPF+ 
 12. 4X SFP+ Twinax Direct attach Cable
+13. Unraid Pro (Hypervisor)
 ### TDB
 1. 2X USB Relay Board to activate coax relay configurations
 2. 12X  DC-18GHz 24VDC SPDT Coaxial Relays
