@@ -184,6 +184,8 @@ The 3970X Threadripper processor has 32 Cores/64 Threads and 88 PCIe 4.0 Lanes w
 2. 12X  DC-18GHz 24VDC SPDT Coaxial Relays
 3. 4X DC-18GHz 24VDC 4PDT Coaxial Relays
 4. Misc Cables and adapters including SMA/SMA patch cables 
+5. SMA Attenuators
+6. Directional Couplers
 
 
 
