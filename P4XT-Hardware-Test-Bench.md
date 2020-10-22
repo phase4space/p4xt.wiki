@@ -157,7 +157,7 @@ This platform consists of off-the-shelf commercial equipment that provides DVB-S
 The generic RF test equipment can be remotely operated and controlled to generate RF inputs to and monitor RF outputs from the various devices under test. Inputs and outputs configurations for various test setups are controlled through remotely operating relays which activate SMA Coaxial Relays. 
 1. Rigol DSG821A Sig Gen w/IQ Modulation 2.1GHz
 2. Rigol OCXO-C08 High Stability Clock
-3. Rigol RSA-6065N Spectrum Analyzer/VNA 6.5 GHz
+3. Rigol RSA-5065N Spectrum Analyzer/VNA 6.5 GHz
 4. Mini-circuits FCPM-6000RC Frequency Counter/Power Meter 6GHz $1,500
 5. Rigol DS1104Z-PLUS 100MHz 4CH DSO/16 CH DIG 
 6. Rigol RPL1116 Logic Analyzer Probe for DS1000Z Plus
