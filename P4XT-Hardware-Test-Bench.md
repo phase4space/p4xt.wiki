@@ -156,12 +156,13 @@ This platform consists of off-the-shelf commercial equipment that provides DVB-S
 ## Generic RF Test Equipment
 The generic RF test equipment can be remotely operated and controlled to generate RF inputs to and monitor RF outputs from the various devices under test. Inputs and outputs configurations for various test setups are controlled through remotely operating relays which activate SMA Coaxial Relays. 
 1. Rigol DSG821A Sig Gen w/IQ Modulation 2.1GHz
-2. Rigol RSA-6065N Spectrum Analyzer/VNA 6.5 GHz
-3. Mini-circuits FCPM-6000RC Frequency Counter/Power Meter 6GHz $1,500
-4. Rigol DS1104Z-PLUS 100MHz 4CH DSO/16 CH DIG 
-5. Rigol RPL1116 Logic Analyzer Probe for DS1000Z Plus
-6. Rigol DP832 Triple Output 195 Watt Power Supply w/remote control.
-7. Ettus B210 Mini (for customize test and signal generation from GR). 
+2. Rigol OCXO-C08 High Stability Clock
+3. Rigol RSA-6065N Spectrum Analyzer/VNA 6.5 GHz
+4. Mini-circuits FCPM-6000RC Frequency Counter/Power Meter 6GHz $1,500
+5. Rigol DS1104Z-PLUS 100MHz 4CH DSO/16 CH DIG 
+6. Rigol RPL1116 Logic Analyzer Probe for DS1000Z Plus
+7. Rigol DP832 Triple Output 195 Watt Power Supply w/remote control.
+8. Ettus B210 Mini (for customize test and signal generation from GR). 
 ## PCIe 4 PC Test Platform.
 The PCIe 4 Test Platform is a high end PC based host system for multiple virtual machines that run the various software tools e.g. vivado, and provides access to the various hardware test capabilities. The machine is optimized to provide very high PCIe Lane bandwidth, Ethernet Connectivity, and very high speed recording and playback of IQ streams. 
 
@@ -179,7 +180,7 @@ The 3970X Threadripper processor has 32 Cores/64 Threads and 88 PCIe 4.0 Lanes w
 11. Netgear XS512EM 12-Port 10GigE/Multi-Gigabit Managed switch with 2 SPF+ 
 12. 4X SFP+ Twinax Direct attach Cable
 13. Unraid Pro (Hypervisor)
-### TDB
+## TDB
 1. 2X USB Relay Board to activate coax relay configurations
 2. 12X  DC-18GHz 24VDC SPDT Coaxial Relays
 3. 4X DC-18GHz 24VDC 4PDT Coaxial Relays
