@@ -8,7 +8,7 @@ The p4xt concept began to crystallize during 2019 with a formal project proposal
 Following the project kickoff session, funding for Phase I of the project was provided through generous grants from the ARRL Foundation and the Yasme Foundation. Additional funding for Phase II of the project was provided by a very generous grant from Amateur Radio Digital Communications (ARDC). 
 
 ## Status
-At the present time, all of the descriptions in this WiKi can be considered to be provisional and subject to change. Very little is currently frozen. As specification do become frozen, they will be expressed within formal specifications which will be maintained in the repository associated with this wiki. 
+At the present time, all of the descriptions in this WiKi can be considered to be provisional and subject to change. Very little is currently frozen. As specification do become frozen, they will be expressed within formal specifications which will be maintained in the repository associated with this wiki. This wiki primarily contains ideas that are thrown out for comment and discussion that hopefully leads to crystalization. 
 
 ## Slack Collaboration
 Collaboration on the P4XT project takes place primarily through slack channels and through ad hocs group working on specific tasks sets managed through trello. 
