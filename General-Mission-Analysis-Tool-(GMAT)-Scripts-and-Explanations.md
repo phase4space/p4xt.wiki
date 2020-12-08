@@ -1,3 +1,7 @@
+GMAT stands for General Mission Analysis Tool. This is an open source framework from NASA that allows high-fidelity mission planning. Find more information about this tool here:
+
+https://opensource.gsfc.nasa.gov/projects/GMAT/index.php
+
 ## LEO-to-GEO Model
 
 Script location: https://github.com/phase4space/p4xt/blob/main/GMAT/ORIcubesat.script
