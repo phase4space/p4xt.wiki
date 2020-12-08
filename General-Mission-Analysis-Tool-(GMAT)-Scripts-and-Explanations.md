@@ -2,6 +2,10 @@
 
 Script location: https://github.com/phase4space/p4xt/blob/main/GMAT/ORIcubesat.script
 Script resources: 
+https://github.com/phase4space/p4xt/blob/main/GMAT/SolarCel.jpg
+https://github.com/phase4space/p4xt/blob/main/GMAT/Steel.jpg
+https://github.com/phase4space/p4xt/blob/main/GMAT/ori_cubesat.3ds
+
  
 ### from Achim Vollhardt
 
@@ -39,3 +43,36 @@ So clearly, this script does not fully represent what is
 required. Much more likely a slow (weeks, if not months) spiraling up to
 the destination orbit is required with multiple passes through the Van
 Allen belts.
+
+
+## LEO-to-GEO Model with Electric Propulsion
+
+Script location: https://github.com/phase4space/p4xt/blob/main/GMAT/ORIcubesat_electric.script
+Script resources: 
+https://github.com/phase4space/p4xt/blob/main/GMAT/SolarCel.jpg
+https://github.com/phase4space/p4xt/blob/main/GMAT/Steel.jpg
+https://github.com/phase4space/p4xt/blob/main/GMAT/ori_cubesat.3ds
+ 
+### from Achim Vollhardt
+
+## Introduction
+
+29 October 2020
+
+Achim prepared a new GMAT simulation and the situation with this electric
+thruster looks challenging.
+
+Assuming the JCSAT-18 GTO (which actually did not have neither close to
+zero inclination nor apogee near GSO), it would take about 74 days of
+continuous thrust to lift the orbit from a 20300x272 km orbit to a
+36000x9600 km orbit. Comparing this to other fully electric comsats
+which lifted from GTO to GSO, this seems plausible given the
+weight to thrust ratio.
+
+But this also means (given an average orbital period of 35000 seconds or
+10h, you would have on the order of 160-180 orbits which all cross the
+inner Van Allen belt, depending on the orbital geometry possibly even at
+apogee (so spending lot of time there).
+
+Energy budget with things like eclipses and non-optimum orientation
+(thrust vector vs. sun vector) would increase the transit times of course.
