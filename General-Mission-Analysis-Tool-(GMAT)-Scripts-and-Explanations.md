@@ -1,11 +1,11 @@
 ## LEO-to-GEO Model
 
 Script location: https://github.com/phase4space/p4xt/blob/main/GMAT/ORIcubesat.script
+
 Script resources: 
 https://github.com/phase4space/p4xt/blob/main/GMAT/SolarCel.jpg
 https://github.com/phase4space/p4xt/blob/main/GMAT/Steel.jpg
 https://github.com/phase4space/p4xt/blob/main/GMAT/ori_cubesat.3ds
-
  
 ### from Achim Vollhardt
 
@@ -48,6 +48,7 @@ Allen belts.
 ## LEO-to-GEO Model with Electric Propulsion
 
 Script location: https://github.com/phase4space/p4xt/blob/main/GMAT/ORIcubesat_electric.script
+
 Script resources: 
 https://github.com/phase4space/p4xt/blob/main/GMAT/SolarCel.jpg
 https://github.com/phase4space/p4xt/blob/main/GMAT/Steel.jpg
