@@ -1,4 +1,8 @@
-# LEO-to-GEO Model 
+## LEO-to-GEO Model
+
+Script location: https://github.com/phase4space/p4xt/blob/main/GMAT/ORIcubesat.script
+Script resources: 
+ 
 ### from Achim Vollhardt
 
 ## Introduction
